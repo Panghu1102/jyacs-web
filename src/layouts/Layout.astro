@@ -72,6 +72,11 @@ function formatCanonicalURL(url: string | URL) {
         {resolvedImage?.src && <meta property="twitter:image" content={resolvedImage.src} />}
     </head>
     <body class="antialiased">
+        <aside role="status" aria-label="网站迁移公告" class="border-b border-sky-200 bg-sky-50 px-4 py-3 text-center text-sm leading-relaxed text-sky-950">
+            <span class="font-semibold">📢 网站迁移公告：</span>
+            本网页内容已不再更新，所有的内容及最新状态已迁移至
+            <a href="https://panghutech.com/zh/projects/JYACS" class="font-semibold underline underline-offset-2 hover:text-sky-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700">https://panghutech.com/zh/projects/JYACS</a>
+        </aside>
         <Header {...configData.header} data-sb-field-path={`${configData._id}:header`} />
         <slot />
         <Footer {...configData.footer} data-sb-field-path={`${configData._id}:footer`} />
